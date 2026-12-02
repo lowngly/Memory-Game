@@ -4,37 +4,43 @@ using UnityEngine;
 
 public class CardController : MonoBehaviour
 {
-    [Header("Referensi Objek")]
+    [Header("Referensi Objek & Aset")]
     [SerializeField] private Card cardPrefab;
     [SerializeField] private Transform gridContainer;
+    [SerializeField] private Sprite[] cardSprites; // Daftar gambar unik (otomatis digandain jadi pasangan)
 
-    [Header("Daftar Ikon Pasangan")]
-    [SerializeField] private Sprite[] iconSprites;
+    [Header("Pengaturan Gameplay")]
+    [SerializeField] private float flipBackDelay = 0.6f; // Jeda sebelum kartu ketutup lagi kalo salah tebak
+
+    [Header("Jeda Animasi Kartu")]
+    [SerializeField] private float spawnStaggerDelay = 0.05f; // Jeda antrean tiap kartu pas baru muncul
+    [SerializeField] private float winStaggerDelay = 0.04f;   // Jeda antrean tiap kartu pas ilang menang
 
     private List<Sprite> spritePairs = new List<Sprite>();
+    private List<Card> spawnedCards = new List<Card>();
     private Card firstSelected;
     private Card secondSelected;
+    private bool isChecking = false;
     private int matchedPairs = 0;
-    private bool isChecking = false; // Mencegah pemain klik kartu ke-3 saat sedang mengecek
 
     private void Start()
     {
-        PreparePairs();
-        CreateCards();
+        PrepareSprites();
+        SpawnCards();
     }
 
-    // 1. Menggandakan setiap ikon menjadi 2 lalu mengacak urutannya
-    private void PreparePairs()
+    // Gandain tiap gambar jadi 2 biar punya pasangan, terus acak urutannya
+    private void PrepareSprites()
     {
         spritePairs.Clear();
 
-        for (int i = 0; i < iconSprites.Length; i++)
+        for (int i = 0; i < cardSprites.Length; i++)
         {
-            spritePairs.Add(iconSprites[i]);
-            spritePairs.Add(iconSprites[i]);
+            spritePairs.Add(cardSprites[i]);
+            spritePairs.Add(cardSprites[i]);
         }
 
-        // Algoritma Fisher-Yates Shuffle untuk mengacak posisi kartu
+        // Acak posisi gambar pake algoritma Fisher-Yates biar susunannya selalu beda tiap mulai
         for (int i = spritePairs.Count - 1; i > 0; i--)
         {
             int randomIndex = Random.Range(0, i + 1);
@@ -44,89 +50,110 @@ public class CardController : MonoBehaviour
         }
     }
 
-    // 2. Memunculkan (Instantiate) kartu ke dalam GridContainer
-    private void CreateCards()
+    // Munculin semua kartu satu per satu dengan jeda antrean
+    private void SpawnCards()
     {
+        spawnedCards.Clear();
+
         for (int i = 0; i < spritePairs.Count; i++)
         {
             Card newCard = Instantiate(cardPrefab, gridContainer);
-            newCard.SetupCard(spritePairs[i], this);
+            newCard.Setup(spritePairs[i], this);
+            newCard.PlayAppearAnimation(i * spawnStaggerDelay);
+            spawnedCards.Add(newCard);
+        }
+
+        // Kunci klik sebentar sampai kartu terakhir selesai muncul biar gak bisa dicuri klik
+        if (spawnedCards.Count > 0)
+        {
+            float totalSpawnTime = (spawnedCards.Count - 1) * spawnStaggerDelay + spawnedCards[0].AppearDuration;
+            StartCoroutine(UnlockBoardAfterIntro(totalSpawnTime));
         }
     }
 
-    // 3. Logika saat pemain memilih kartu
-    public void OnCardSelected(Card card)
+    private IEnumerator UnlockBoardAfterIntro(float waitTime)
     {
-        // Abaikan klik jika sedang mengecek pasangan atau kartu sudah terbuka
-        if (isChecking || card.IsSelected) return;
+        isChecking = true;
+        yield return new WaitForSeconds(waitTime);
+        isChecking = false;
+    }
+
+    // Nerima laporan klik dari kartu yang dipencet pemain
+    public void SelectCard(Card card)
+    {
+        // Cegah pemain ngeklik kartu pas animasi intro jalan atau pas lagi ngecek 2 kartu
+        if (isChecking) return;
 
         if (firstSelected == null)
         {
             firstSelected = card;
             firstSelected.Show();
         }
-        else if (secondSelected == null)
+        else if (secondSelected == null && card != firstSelected)
         {
             secondSelected = card;
             secondSelected.Show();
-            StartCoroutine(CheckMatch());
+            StartCoroutine(CheckMatchRoutine());
         }
     }
 
-    // 4. Mengecek apakah 2 kartu yang terbuka memiliki ikon yang sama
-    private IEnumerator CheckMatch()
+    // Ngecek apakah 2 kartu yang kebuka gambarnya sama atau beda
+    private IEnumerator CheckMatchRoutine()
     {
         isChecking = true;
 
-        // Beri jeda 0.7 detik agar pemain sempat melihat gambar kartu kedua
-        yield return new WaitForSeconds(0.7f);
+        // Tunggu sampai animasi muter kartu kedua selesai dulu
+        yield return new WaitForSeconds(secondSelected.FlipDuration + 0.05f);
 
-        if (firstSelected.RevealedSprite == secondSelected.RevealedSprite)
+        if (firstSelected.IconSprite == secondSelected.IconSprite)
         {
-            // Cocok! Biarkan tetap terbuka
+            firstSelected.SetMatched();
+            secondSelected.SetMatched();
             matchedPairs++;
 
-            // Cek apakah semua pasangan sudah ditemukan
-            if (matchedPairs >= spritePairs.Count / 2)
+            // Kalo semua pasangan udah ketemu, jalanin animasi semua kartu ilang
+            if (matchedPairs >= cardSprites.Length)
             {
-                StartCoroutine(WinCelebration());
+                firstSelected = null;
+                secondSelected = null;
+                StartCoroutine(WinDisappearRoutine());
+                yield break;
             }
         }
         else
         {
-            // Tidak cocok! Tutup kembali kedua kartu
+            // Kalo salah, tunggu bentar biar pemain bisa ngafalin posisinya sebelum muter nutup lagi
+            yield return new WaitForSeconds(flipBackDelay);
+
             firstSelected.Hide();
             secondSelected.Hide();
         }
 
+        // Reset pilihan buat giliran nebak berikutnya
         firstSelected = null;
         secondSelected = null;
         isChecking = false;
     }
 
-    // 5. Animasi perayaan saat semua kartu berhasil dicocokkan
-    private IEnumerator WinCelebration()
+    // Bikin semua kartu maju dikit terus mengecil ilang satu-satu pas menang
+    private IEnumerator WinDisappearRoutine()
     {
-        Debug.Log("Selamat! Semua pasangan kartu berhasil ditemukan!");
+        // Kasih jeda dikit biar efek memudar kartu terakhir kelihatan dulu
+        yield return new WaitForSeconds(0.35f);
 
-        float duration = 0.25f;
-        float elapsed = 0f;
-        Vector3 originalScale = gridContainer.localScale;
-        Vector3 targetScale = originalScale * 1.1f;
-
-        while (elapsed < duration)
+        for (int i = 0; i < spawnedCards.Count; i++)
         {
-            elapsed += Time.deltaTime;
-            gridContainer.localScale = Vector3.Lerp(originalScale, targetScale, elapsed / duration);
-            yield return null;
+            spawnedCards[i].PlayDisappearAnimation(i * winStaggerDelay);
         }
 
-        elapsed = 0f;
-        while (elapsed < duration)
+        // Tunggu sampai kartu terakhir bener-bener ilang
+        if (spawnedCards.Count > 0)
         {
-            elapsed += Time.deltaTime;
-            gridContainer.localScale = Vector3.Lerp(targetScale, originalScale, elapsed / duration);
-            yield return null;
+            float totalDisappearTime = (spawnedCards.Count - 1) * winStaggerDelay + spawnedCards[0].DisappearDuration;
+            yield return new WaitForSeconds(totalDisappearTime);
         }
+
+        Debug.Log("Menang! Semua kartu udah bersih dari layar!");
+        // Nanti kalo mau munculin Panel Menang / Tombol Restart atau balik ke scene lain, taruh di baris ini
     }
 }

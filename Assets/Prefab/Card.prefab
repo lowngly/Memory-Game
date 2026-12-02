@@ -223,3 +223,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Card
   iconImage: {fileID: 7451879409889377787}
   hiddenSprite: {fileID: -5044639396517056953, guid: 7f18314f32c7412488928113ec84211b, type: 3}
+  appearDuration: 0.25
+  disappearDuration: 0.3
+  flipDuration: 0.25
+  matchedAlpha: 0.45
+  fadeDuration: 0.3
