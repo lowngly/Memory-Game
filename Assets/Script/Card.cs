@@ -4,80 +4,265 @@ using UnityEngine.UI;
 
 public class Card : MonoBehaviour
 {
-    [Header("Komponen UI Kartu")]
+    [Header("Referensi UI Kartu")]
+    // Encapsulation: pake [SerializeField] private biar datanya aman gak diubah script luar, tapi tetep bisa diisi lewat Inspector
     [SerializeField] private Image iconImage;
-    [SerializeField] private Sprite hiddenSprite; // Gambar saat kartu tertutup
+    [SerializeField] private Sprite hiddenSprite;
 
-    private Sprite revealedSprite; // Gambar ikon asli kartu ini
+    [Header("Animasi Muncul & Hilang")]
+    [SerializeField] private float appearDuration = 0.25f;    // Lama animasi tiap kartu muncul
+    [SerializeField] private float disappearDuration = 0.3f;  // Lama animasi tiap kartu hilang pas menang
+
+    [Header("Animasi Putar Kartu (Flip)")]
+    [SerializeField] private float flipDuration = 0.25f;      // Total waktu kartu muter
+
+    [Header("Efek Kartu Cocok (Matched)")]
+    [SerializeField] private float matchedAlpha = 0.45f;      // Tingkat pudarnya (0 = ilang total, 1 = terang normal)
+    [SerializeField] private float fadeDuration = 0.3f;       // Lama animasi memudar pas cocok
+
+    private Sprite iconSprite;
     private CardController controller;
+    private CanvasGroup canvasGroup;
+    private Button cardButton;
+    private Coroutine flipCoroutine;
+
     private bool isSelected = false;
+    private bool isFlipping = false;
 
-    // Property read-only (Encapsulation) agar bisa dibaca CardController tanpa diubah sembarangan
-    public bool IsSelected => isSelected;
-    public Sprite RevealedSprite => revealedSprite;
+    // Property read-only biar CardController bisa ngecek data kartu tanpa ngubah langsung
+    public bool IsMatched { get; private set; }
+    public Sprite IconSprite => iconSprite;
+    public float FlipDuration => flipDuration;
+    public float AppearDuration => appearDuration;
+    public float DisappearDuration => disappearDuration;
 
-    // Dipanggil oleh CardController saat kartu pertama kali dibuat
-    public void SetupCard(Sprite icon, CardController cardController)
+    private void Awake()
     {
-        revealedSprite = icon;
-        controller = cardController;
-        iconImage.sprite = hiddenSprite;
-        isSelected = false;
+        // Ambil komponen CanvasGroup buat ngatur transparansi kartu + ikon sekaligus
+        canvasGroup = GetComponent<CanvasGroup>();
+        if (canvasGroup == null)
+            canvasGroup = gameObject.AddComponent<CanvasGroup>();
+
+        cardButton = GetComponent<Button>();
     }
 
-    // Dipanggil saat tombol kartu diklik pemain
+    // Dipanggil pas kartu pertama kali dimunculin buat ngisi gambar asli sama nyambungin ke controller
+    public void Setup(Sprite sprite, CardController cardController)
+    {
+        iconSprite = sprite;
+        controller = cardController;
+        IsMatched = false;
+        isSelected = false;
+        isFlipping = false;
+
+        canvasGroup.alpha = 1f;
+        transform.localRotation = Quaternion.identity;
+        transform.localScale = Vector3.one;
+
+        if (cardButton != null)
+            cardButton.enabled = true;
+
+        ApplyCardFace(false);
+    }
+
+    // Jalanin animasi kartu muncul dengan jeda antrean (delay)
+    public void PlayAppearAnimation(float delay)
+    {
+        // Langsung umpetin di awal biar gak kedip kelihatan sebelum gilirannya muncul
+        transform.localScale = Vector3.zero;
+        canvasGroup.alpha = 0f;
+
+        StartCoroutine(AppearRoutine(delay));
+    }
+
+    private IEnumerator AppearRoutine(float delay)
+    {
+        if (delay > 0f)
+            yield return new WaitForSeconds(delay);
+
+        // Tahap 1: Membesar dari 0 ke 1.12 (efek membal dikit) sambil muncul terang
+        float growTime = appearDuration * 0.7f;
+        float elapsed = 0f;
+
+        while (elapsed < growTime)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / growTime;
+            transform.localScale = Vector3.Lerp(Vector3.zero, Vector3.one * 1.12f, t);
+            canvasGroup.alpha = Mathf.Lerp(0f, 1f, t);
+            yield return null;
+        }
+
+        // Tahap 2: Balik mulus dari 1.12 ke ukuran normal (1)
+        float settleTime = appearDuration * 0.3f;
+        elapsed = 0f;
+
+        while (elapsed < settleTime)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / settleTime;
+            transform.localScale = Vector3.Lerp(Vector3.one * 1.12f, Vector3.one, t);
+            yield return null;
+        }
+
+        transform.localScale = Vector3.one;
+        canvasGroup.alpha = 1f;
+    }
+
+    // Jalanin animasi kartu maju dikit terus mengecil hilang pas menang
+    public void PlayDisappearAnimation(float delay)
+    {
+        StartCoroutine(DisappearRoutine(delay));
+    }
+
+    private IEnumerator DisappearRoutine(float delay)
+    {
+        if (delay > 0f)
+            yield return new WaitForSeconds(delay);
+
+        float startAlpha = canvasGroup.alpha;
+
+        // Tahap 1: Maju / membesar dikit (1 -> 1.12) sebelum ilang
+        float popTime = disappearDuration * 0.3f;
+        float elapsed = 0f;
+
+        while (elapsed < popTime)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / popTime;
+            transform.localScale = Vector3.Lerp(Vector3.one, Vector3.one * 1.12f, t);
+            yield return null;
+        }
+
+        // Tahap 2: Mengecil ke 0 sambil memudar sampai ilang total
+        float shrinkTime = disappearDuration * 0.7f;
+        elapsed = 0f;
+
+        while (elapsed < shrinkTime)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / shrinkTime;
+            transform.localScale = Vector3.Lerp(Vector3.one * 1.12f, Vector3.zero, t);
+            canvasGroup.alpha = Mathf.Lerp(startAlpha, 0f, t);
+            yield return null;
+        }
+
+        transform.localScale = Vector3.zero;
+        canvasGroup.alpha = 0f;
+    }
+
+    // Method ini dihubungkan ke event OnClick() pada komponen Button
     public void OnCardClick()
     {
-        if (controller != null)
-        {
-            controller.OnCardSelected(this);
-        }
+        // Abaikan klik kalo kartu lagi muter, udah kebuka, udah cocok, atau controller-nya kosong
+        if (isFlipping || isSelected || IsMatched || controller == null) return;
+
+        controller.SelectCard(this);
     }
 
-    // Membuka kartu dengan animasi putar
+    // Buka kartu pake animasi muter
     public void Show()
     {
         isSelected = true;
-        StopAllCoroutines();
-        StartCoroutine(FlipAnimation(revealedSprite));
+        StartFlip(true);
     }
 
-    // Menutup kembali kartu jika tidak cocok
+    // Tutup kartu balik ke punggung kartu pake animasi muter
     public void Hide()
     {
         isSelected = false;
-        StopAllCoroutines();
-        StartCoroutine(FlipAnimation(hiddenSprite));
+        StartFlip(false);
     }
 
-    // Animasi membalik kartu pada sumbu Y (0 -> 90 derajat ganti gambar -> kembali ke 0)
-    private IEnumerator FlipAnimation(Sprite targetSprite)
+    private void StartFlip(bool showFront)
     {
-        float duration = 0.15f;
+        if (flipCoroutine != null)
+            StopCoroutine(flipCoroutine);
+
+        flipCoroutine = StartCoroutine(FlipRoutine(showFront));
+    }
+
+    // Coroutine muter kartu 0 -> 90 derajat, ganti gambar pas di tengah, lalu balik 90 -> 0 derajat
+    private IEnumerator FlipRoutine(bool showFront)
+    {
+        isFlipping = true;
+        float halfDuration = flipDuration * 0.5f;
         float elapsed = 0f;
 
-        // Putar kartu menyamping hingga 90 derajat
-        while (elapsed < duration)
+        while (elapsed < halfDuration)
         {
             elapsed += Time.deltaTime;
-            float angle = Mathf.Lerp(0f, 90f, elapsed / duration);
+            float angle = Mathf.Lerp(0f, 90f, elapsed / halfDuration);
             transform.localRotation = Quaternion.Euler(0f, angle, 0f);
             yield return null;
         }
 
-        // Ganti gambar di tengah putaran agar tidak terlihat terbalik/mirror
-        iconImage.sprite = targetSprite;
+        ApplyCardFace(showFront);
 
-        // Putar kembali ke posisi menghadap depan (0 derajat)
         elapsed = 0f;
-        while (elapsed < duration)
+        while (elapsed < halfDuration)
         {
             elapsed += Time.deltaTime;
-            float angle = Mathf.Lerp(90f, 0f, elapsed / duration);
+            float angle = Mathf.Lerp(90f, 0f, elapsed / halfDuration);
             transform.localRotation = Quaternion.Euler(0f, angle, 0f);
             yield return null;
         }
 
         transform.localRotation = Quaternion.identity;
+        isFlipping = false;
+        flipCoroutine = null;
+    }
+
+    // Ngatur gambar mana yang ditampilin (depan = ikon asli, belakang = punggung kartu)
+    private void ApplyCardFace(bool showFront)
+    {
+        if (iconImage == null) return;
+
+        if (showFront)
+        {
+            iconImage.enabled = true;
+            iconImage.sprite = iconSprite;
+        }
+        else
+        {
+            if (hiddenSprite != null)
+            {
+                iconImage.enabled = true;
+                iconImage.sprite = hiddenSprite;
+            }
+            else
+            {
+                iconImage.enabled = false;
+            }
+        }
+    }
+
+    // Dipanggil pas pasangan kartu ketemu biar memudar halus dan gak bisa diklik lagi
+    public void SetMatched()
+    {
+        IsMatched = true;
+        isSelected = false;
+
+        // Matiin komponen Button biar gak bisa diklik, tapi warnanya gak berubah abu-abu kusam bawaan Unity
+        if (cardButton != null)
+            cardButton.enabled = false;
+
+        StartCoroutine(FadeMatchedRoutine());
+    }
+
+    // Coroutine buat nurunin alpha kartu pelan-pelan biar transisinya mulus
+    private IEnumerator FadeMatchedRoutine()
+    {
+        float elapsed = 0f;
+        float startAlpha = canvasGroup.alpha;
+
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+            canvasGroup.alpha = Mathf.Lerp(startAlpha, matchedAlpha, elapsed / fadeDuration);
+            yield return null;
+        }
+
+        canvasGroup.alpha = matchedAlpha;
     }
 }
