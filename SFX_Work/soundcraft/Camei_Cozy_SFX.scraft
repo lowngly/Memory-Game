@@ -1,0 +1,4775 @@
+{
+  "format_version": 1,
+  "name": "Camei_Cozy_SFX",
+  "sample_rate": 48000,
+  "bit_depth": "Int24",
+  "frame_rate": "Fps30",
+  "timecode_start": 0,
+  "tempo": {
+    "tempos": [
+      {
+        "tick": 0,
+        "bpm": 120.0
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ]
+  },
+  "key_signatures": [],
+  "tracks": [
+    {
+      "id": 1,
+      "name": "01_Bubble_Pops",
+      "kind": "Audio",
+      "format": "Stereo",
+      "color": [
+        255,
+        165,
+        205
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "01_Bubble_Pops",
+          "clips": [
+            {
+              "id": 108,
+              "name": "pop_mouth1_sweet",
+              "start": 240,
+              "length": 4842,
+              "content": {
+                "Audio": {
+                  "source": 35,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 32,
+              "name": "pop_sm7b_mid",
+              "start": 96000,
+              "length": 4800,
+              "content": {
+                "Audio": {
+                  "source": 31,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 34,
+              "name": "pop_mouth3_mid",
+              "start": 144000,
+              "length": 4561,
+              "content": {
+                "Audio": {
+                  "source": 33,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 36,
+              "name": "pop_mouth1_sweet",
+              "start": 192000,
+              "length": 4842,
+              "content": {
+                "Audio": {
+                  "source": 35,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 38,
+              "name": "pop_mouth6_warm",
+              "start": 240000,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 37,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 40,
+              "name": "pop_plop_soft",
+              "start": 290880,
+              "length": 4984,
+              "content": {
+                "Audio": {
+                  "source": 39,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 42,
+              "name": "pop_sm7b_hi",
+              "start": 338880,
+              "length": 3633,
+              "content": {
+                "Audio": {
+                  "source": 41,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 112,
+              "name": "pop_mouth3_mid",
+              "start": 386640,
+              "length": 4561,
+              "content": {
+                "Audio": {
+                  "source": 33,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 44,
+              "name": "pop_cork_brush",
+              "start": 434880,
+              "length": 4984,
+              "content": {
+                "Audio": {
+                  "source": 43,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 46,
+              "name": "pop_plop_low",
+              "start": 482160,
+              "length": 6655,
+              "content": {
+                "Audio": {
+                  "source": 45,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 113,
+              "name": "pop_plop_low",
+              "start": 578160,
+              "length": 6655,
+              "content": {
+                "Audio": {
+                  "source": 45,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 48,
+              "name": "pop_cork_wine",
+              "start": 624000,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 47,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 117,
+              "name": "pop_cork_brush",
+              "start": 696000,
+              "length": 4984,
+              "content": {
+                "Audio": {
+                  "source": 43,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 50,
+              "name": "pop_lips_cork",
+              "start": 768000,
+              "length": 4402,
+              "content": {
+                "Audio": {
+                  "source": 49,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 52,
+              "name": "pop_cute_hi",
+              "start": 984000,
+              "length": 4191,
+              "content": {
+                "Audio": {
+                  "source": 51,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 129,
+              "name": "pop_sm7b_hi",
+              "start": 1032000,
+              "length": 3633,
+              "content": {
+                "Audio": {
+                  "source": 41,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 130,
+              "name": "pop_cork_wine",
+              "start": 1080000,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 47,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 133,
+              "name": "pop_cork_wine",
+              "start": 1128240,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 47,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 144,
+              "name": "pop_cute_hi",
+              "start": 1145040,
+              "length": 4191,
+              "content": {
+                "Audio": {
+                  "source": 51,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 152,
+              "name": "pop_mouth1_sweet",
+              "start": 1272240,
+              "length": 4842,
+              "content": {
+                "Audio": {
+                  "source": 35,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 159,
+              "name": "pop_sm7b_mid",
+              "start": 1310400,
+              "length": 3360,
+              "content": {
+                "Audio": {
+                  "source": 31,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 160,
+              "name": "pop_mouth3_mid",
+              "start": 1313760,
+              "length": 3360,
+              "content": {
+                "Audio": {
+                  "source": 33,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 162,
+              "name": "pop_mouth1_sweet",
+              "start": 1317120,
+              "length": 3360,
+              "content": {
+                "Audio": {
+                  "source": 35,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 164,
+              "name": "pop_mouth6_warm",
+              "start": 1320480,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 37,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 167,
+              "name": "pop_plop_soft",
+              "start": 1344480,
+              "length": 4984,
+              "content": {
+                "Audio": {
+                  "source": 39,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 169,
+              "name": "pop_sm7b_hi",
+              "start": 1363680,
+              "length": 3633,
+              "content": {
+                "Audio": {
+                  "source": 41,
+                  "offset": 0
+                }
+              },
+              "gain_db": -3.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 170,
+              "name": "pop_cork_wine",
+              "start": 1376640,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 47,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 176,
+              "name": "pop_cork_wine",
+              "start": 1413840,
+              "length": 4704,
+              "content": {
+                "Audio": {
+                  "source": 47,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 185,
+              "name": "pop_cute_hi",
+              "start": 1430640,
+              "length": 4191,
+              "content": {
+                "Audio": {
+                  "source": 51,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.5,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1-2"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 4000.0,
+              "high_mid_gain": 0.0,
+              "high_mid_q": 1.0,
+              "high_shelf_freq": 6000.0,
+              "high_shelf_gain": -2.5,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 190.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 420.0,
+              "low_mid_gain": 2.0,
+              "low_mid_q": 1.1,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 6500.0,
+              "lpf_on": 1.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1050.0,
+              "mid_gain": 1.5,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          {
+            "plugin": "compressor",
+            "params": {
+              "attack": 6.0,
+              "knee": 6.0,
+              "limiter": 0.0,
+              "lookahead": 0.0,
+              "makeup": 1.5,
+              "mix": 100.0,
+              "ratio": 2.8,
+              "release": 55.0,
+              "sc_hpf_freq": 100.0,
+              "sc_hpf_on": 0.0,
+              "threshold": -14.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          {
+            "target": {
+              "Bus": 6
+            },
+            "level_db": -19.0,
+            "pan": 0.0,
+            "mute": false,
+            "pre_fader": false,
+            "follow_main_pan": true,
+            "surround": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 2,
+      "name": "02_Card_Flips",
+      "kind": "Audio",
+      "format": "Stereo",
+      "color": [
+        245,
+        220,
+        175
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "02_Card_Flips",
+          "clips": [
+            {
+              "id": 54,
+              "name": "card_page_open1",
+              "start": 288000,
+              "length": 8160,
+              "content": {
+                "Audio": {
+                  "source": 53,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 56,
+              "name": "card_flip_open1",
+              "start": 336000,
+              "length": 8394,
+              "content": {
+                "Audio": {
+                  "source": 55,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 58,
+              "name": "card_page_open2",
+              "start": 384000,
+              "length": 7043,
+              "content": {
+                "Audio": {
+                  "source": 57,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 60,
+              "name": "card_flip_open2",
+              "start": 432000,
+              "length": 8137,
+              "content": {
+                "Audio": {
+                  "source": 59,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 62,
+              "name": "card_close_soft1",
+              "start": 480000,
+              "length": 7852,
+              "content": {
+                "Audio": {
+                  "source": 61,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 64,
+              "name": "card_close_soft2",
+              "start": 528000,
+              "length": 7764,
+              "content": {
+                "Audio": {
+                  "source": 63,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 66,
+              "name": "card_close_soft3",
+              "start": 576000,
+              "length": 7543,
+              "content": {
+                "Audio": {
+                  "source": 65,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 166,
+              "name": "card_page_open1",
+              "start": 1341600,
+              "length": 8160,
+              "content": {
+                "Audio": {
+                  "source": 53,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 168,
+              "name": "card_flip_open1",
+              "start": 1360800,
+              "length": 8394,
+              "content": {
+                "Audio": {
+                  "source": 55,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -1.5,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1-2"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 3600.0,
+              "high_mid_gain": -2.0,
+              "high_mid_q": 1.5,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 280.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 250.0,
+              "low_mid_gain": 0.0,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 7600.0,
+              "lpf_on": 1.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1300.0,
+              "mid_gain": 1.0,
+              "mid_q": 0.9,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          {
+            "target": {
+              "Bus": 6
+            },
+            "level_db": -21.0,
+            "pan": 0.0,
+            "mute": false,
+            "pre_fader": false,
+            "follow_main_pan": true,
+            "surround": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 3,
+      "name": "03_Wood_Taps",
+      "kind": "Audio",
+      "format": "Stereo",
+      "color": [
+        225,
+        168,
+        125
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "03_Wood_Taps",
+          "clips": [
+            {
+              "id": 68,
+              "name": "wood_click_tiny",
+              "start": 0,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 109,
+              "name": "wood_click_tiny",
+              "start": 96000,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 70,
+              "name": "wood_click_warm",
+              "start": 144000,
+              "length": 2124,
+              "content": {
+                "Audio": {
+                  "source": 69,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 110,
+              "name": "wood_click_tiny",
+              "start": 192000,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 111,
+              "name": "wood_click_warm",
+              "start": 240000,
+              "length": 2124,
+              "content": {
+                "Audio": {
+                  "source": 69,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 72,
+              "name": "wood_knock_low",
+              "start": 530304,
+              "length": 5280,
+              "content": {
+                "Audio": {
+                  "source": 71,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.5,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 74,
+              "name": "marimba_bonk_soft",
+              "start": 840000,
+              "length": 8137,
+              "content": {
+                "Audio": {
+                  "source": 73,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 76,
+              "name": "wood_knock_soft",
+              "start": 912000,
+              "length": 3726,
+              "content": {
+                "Audio": {
+                  "source": 75,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 132,
+              "name": "wood_click_tiny",
+              "start": 1128000,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 151,
+              "name": "wood_click_tiny",
+              "start": 1272000,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 175,
+              "name": "wood_click_tiny",
+              "start": 1413600,
+              "length": 1735,
+              "content": {
+                "Audio": {
+                  "source": 67,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -7.5,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1-2"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 4000.0,
+              "high_mid_gain": 0.0,
+              "high_mid_q": 1.0,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 190.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 480.0,
+              "low_mid_gain": 1.5,
+              "low_mid_q": 1.1,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 5200.0,
+              "lpf_on": 1.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1000.0,
+              "mid_gain": 0.0,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          {
+            "target": {
+              "Bus": 6
+            },
+            "level_db": -19.0,
+            "pan": 0.0,
+            "mute": false,
+            "pre_fader": false,
+            "follow_main_pan": true,
+            "surround": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 4,
+      "name": "04_Kalimba_Notes",
+      "kind": "Audio",
+      "format": "Stereo",
+      "color": [
+        150,
+        225,
+        185
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "04_Kalimba_Notes",
+          "clips": [
+            {
+              "id": 78,
+              "name": "kal_C5",
+              "start": 576,
+              "length": 3984,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 80,
+              "name": "kal_G5",
+              "start": 4560,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 83,
+              "name": "kal_C6",
+              "start": 8640,
+              "length": 27840,
+              "content": {
+                "Audio": {
+                  "source": 82,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 114,
+              "name": "kal_C5",
+              "start": 624720,
+              "length": 4320,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 115,
+              "name": "kal_G5",
+              "start": 629040,
+              "length": 23040,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 86,
+              "name": "kal_E4",
+              "start": 696720,
+              "length": 4320,
+              "content": {
+                "Audio": {
+                  "source": 85,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 118,
+              "name": "kal_C5",
+              "start": 701040,
+              "length": 21600,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 121,
+              "name": "kal_G5",
+              "start": 768720,
+              "length": 4320,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 122,
+              "name": "kal_C6",
+              "start": 773040,
+              "length": 27840,
+              "content": {
+                "Audio": {
+                  "source": 82,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 88,
+              "name": "kal_D5",
+              "start": 840480,
+              "length": 5280,
+              "content": {
+                "Audio": {
+                  "source": 87,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 90,
+              "name": "kal_A4",
+              "start": 845760,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 89,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 125,
+              "name": "kal_A4",
+              "start": 912480,
+              "length": 5280,
+              "content": {
+                "Audio": {
+                  "source": 89,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 126,
+              "name": "kal_E4",
+              "start": 917760,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 85,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 134,
+              "name": "kal_C5",
+              "start": 1128720,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 136,
+              "name": "kal_D5",
+              "start": 1132800,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 87,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 139,
+              "name": "kal_G5",
+              "start": 1136880,
+              "length": 8160,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 145,
+              "name": "kal_C6",
+              "start": 1145040,
+              "length": 27840,
+              "content": {
+                "Audio": {
+                  "source": 82,
+                  "offset": 0
+                }
+              },
+              "gain_db": 1.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 147,
+              "name": "kal_E6",
+              "start": 1172880,
+              "length": 960,
+              "content": {
+                "Audio": {
+                  "source": 94,
+                  "offset": 26880
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 153,
+              "name": "kal_C5",
+              "start": 1272576,
+              "length": 3984,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 154,
+              "name": "kal_G5",
+              "start": 1276560,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 156,
+              "name": "kal_C6",
+              "start": 1280640,
+              "length": 27840,
+              "content": {
+                "Audio": {
+                  "source": 82,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 171,
+              "name": "kal_C5",
+              "start": 1377360,
+              "length": 4320,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 172,
+              "name": "kal_G5",
+              "start": 1381680,
+              "length": 23040,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 177,
+              "name": "kal_C5",
+              "start": 1414320,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 77,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 178,
+              "name": "kal_D5",
+              "start": 1418400,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 87,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 180,
+              "name": "kal_G5",
+              "start": 1422480,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 79,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 183,
+              "name": "kal_B5",
+              "start": 1426560,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 92,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 186,
+              "name": "kal_C6",
+              "start": 1430640,
+              "length": 960,
+              "content": {
+                "Audio": {
+                  "source": 82,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 188,
+              "name": "kal_E6",
+              "start": 1431600,
+              "length": 27840,
+              "content": {
+                "Audio": {
+                  "source": 94,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1-2"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 3400.0,
+              "high_mid_gain": -1.8,
+              "high_mid_q": 1.4,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 210.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 380.0,
+              "low_mid_gain": 1.5,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 8500.0,
+              "lpf_on": 1.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 980.0,
+              "mid_gain": 0.8,
+              "mid_q": 0.9,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          {
+            "plugin": "compressor",
+            "params": {
+              "attack": 8.0,
+              "knee": 6.0,
+              "limiter": 0.0,
+              "lookahead": 0.0,
+              "makeup": 1.0,
+              "mix": 100.0,
+              "ratio": 2.2,
+              "release": 85.0,
+              "sc_hpf_freq": 100.0,
+              "sc_hpf_on": 0.0,
+              "threshold": -15.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          {
+            "target": {
+              "Bus": 6
+            },
+            "level_db": -14.0,
+            "pan": 0.0,
+            "mute": false,
+            "pre_fader": false,
+            "follow_main_pan": true,
+            "surround": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 5,
+      "name": "05_Glockenspiel",
+      "kind": "Audio",
+      "format": "Stereo",
+      "color": [
+        165,
+        210,
+        250
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "05_Glockenspiel",
+          "clips": [
+            {
+              "id": 98,
+              "name": "glock_C7",
+              "start": 8640,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 100,
+              "name": "glock_G6",
+              "start": 629040,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 99,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 120,
+              "name": "glock_C7",
+              "start": 701040,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 124,
+              "name": "glock_C7",
+              "start": 773040,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 128,
+              "name": "glock_G6",
+              "start": 984000,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 99,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 102,
+              "name": "glock_A6",
+              "start": 1032000,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 101,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 131,
+              "name": "glock_C7",
+              "start": 1080000,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": -2.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 142,
+              "name": "glock_G6",
+              "start": 1136880,
+              "length": 8160,
+              "content": {
+                "Audio": {
+                  "source": 99,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 148,
+              "name": "glock_C7",
+              "start": 1145040,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 1.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 150,
+              "name": "glock_G7",
+              "start": 1176240,
+              "length": 11520,
+              "content": {
+                "Audio": {
+                  "source": 105,
+                  "offset": 23040
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 158,
+              "name": "glock_C7",
+              "start": 1280640,
+              "length": 31200,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 174,
+              "name": "glock_G6",
+              "start": 1381680,
+              "length": 20160,
+              "content": {
+                "Audio": {
+                  "source": 99,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 182,
+              "name": "glock_G6",
+              "start": 1422480,
+              "length": 8160,
+              "content": {
+                "Audio": {
+                  "source": 99,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 190,
+              "name": "glock_C7",
+              "start": 1430640,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 97,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 192,
+              "name": "glock_E7",
+              "start": 1434720,
+              "length": 4080,
+              "content": {
+                "Audio": {
+                  "source": 103,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            },
+            {
+              "id": 195,
+              "name": "glock_G7",
+              "start": 1438800,
+              "length": 34560,
+              "content": {
+                "Audio": {
+                  "source": 105,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -7.0,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1-2"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 3800.0,
+              "high_mid_gain": -2.2,
+              "high_mid_q": 1.5,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 560.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 250.0,
+              "low_mid_gain": 0.0,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 10500.0,
+              "lpf_on": 1.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1000.0,
+              "mid_gain": 0.0,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          {
+            "target": {
+              "Bus": 6
+            },
+            "level_db": -13.0,
+            "pan": 0.0,
+            "mute": false,
+            "pre_fader": false,
+            "follow_main_pan": true,
+            "surround": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 7,
+      "name": "FX_CozyRoom_Verb",
+      "kind": "Aux",
+      "format": "Stereo",
+      "color": [
+        200,
+        175,
+        240
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "FX_CozyRoom_Verb",
+          "clips": []
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -5.0,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Bus": 6
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 4200.0,
+              "decay": 0.32,
+              "diffusion": 78.0,
+              "low_cut": 320.0,
+              "mix": 100.0,
+              "pre_delay": 6.0,
+              "size": 24.0,
+              "width": 65.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "volume",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 8,
+      "name": "Master 1",
+      "kind": "Master",
+      "format": "Stereo",
+      "color": [
+        140,
+        140,
+        140
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "Master 1",
+          "clips": []
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 0.0,
+        "pan": [
+          -1.0,
+          1.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": "Main",
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "maximizer",
+            "params": {
+              "ceiling": -1.5,
+              "release": 45.0,
+              "threshold": -0.5
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "volume",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    }
+  ],
+  "sources": [
+    {
+      "id": 31,
+      "name": "pop_sm7b_mid",
+      "path": "Audio Files/pop_sm7b_mid.wav",
+      "channels": 2,
+      "frames": 4800,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 33,
+      "name": "pop_mouth3_mid",
+      "path": "Audio Files/pop_mouth3_mid.wav",
+      "channels": 2,
+      "frames": 4561,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 35,
+      "name": "pop_mouth1_sweet",
+      "path": "Audio Files/pop_mouth1_sweet.wav",
+      "channels": 2,
+      "frames": 4842,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 37,
+      "name": "pop_mouth6_warm",
+      "path": "Audio Files/pop_mouth6_warm.wav",
+      "channels": 2,
+      "frames": 4704,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 39,
+      "name": "pop_plop_soft",
+      "path": "Audio Files/pop_plop_soft.wav",
+      "channels": 2,
+      "frames": 4984,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 41,
+      "name": "pop_sm7b_hi",
+      "path": "Audio Files/pop_sm7b_hi.wav",
+      "channels": 2,
+      "frames": 3633,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 43,
+      "name": "pop_cork_brush",
+      "path": "Audio Files/pop_cork_brush.wav",
+      "channels": 2,
+      "frames": 4984,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 45,
+      "name": "pop_plop_low",
+      "path": "Audio Files/pop_plop_low.wav",
+      "channels": 2,
+      "frames": 6655,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 47,
+      "name": "pop_cork_wine",
+      "path": "Audio Files/pop_cork_wine.wav",
+      "channels": 2,
+      "frames": 4704,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 49,
+      "name": "pop_lips_cork",
+      "path": "Audio Files/pop_lips_cork.wav",
+      "channels": 2,
+      "frames": 4402,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 51,
+      "name": "pop_cute_hi",
+      "path": "Audio Files/pop_cute_hi.wav",
+      "channels": 2,
+      "frames": 4191,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 53,
+      "name": "card_page_open1",
+      "path": "Audio Files/card_page_open1.wav",
+      "channels": 2,
+      "frames": 8160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 55,
+      "name": "card_flip_open1",
+      "path": "Audio Files/card_flip_open1.wav",
+      "channels": 2,
+      "frames": 8394,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 57,
+      "name": "card_page_open2",
+      "path": "Audio Files/card_page_open2.wav",
+      "channels": 2,
+      "frames": 7043,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 59,
+      "name": "card_flip_open2",
+      "path": "Audio Files/card_flip_open2.wav",
+      "channels": 2,
+      "frames": 8137,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 61,
+      "name": "card_close_soft1",
+      "path": "Audio Files/card_close_soft1.wav",
+      "channels": 2,
+      "frames": 7852,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 63,
+      "name": "card_close_soft2",
+      "path": "Audio Files/card_close_soft2.wav",
+      "channels": 2,
+      "frames": 7764,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 65,
+      "name": "card_close_soft3",
+      "path": "Audio Files/card_close_soft3.wav",
+      "channels": 2,
+      "frames": 7543,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 67,
+      "name": "wood_click_tiny",
+      "path": "Audio Files/wood_click_tiny.wav",
+      "channels": 2,
+      "frames": 1735,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 69,
+      "name": "wood_click_warm",
+      "path": "Audio Files/wood_click_warm.wav",
+      "channels": 2,
+      "frames": 2124,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 71,
+      "name": "wood_knock_low",
+      "path": "Audio Files/wood_knock_low.wav",
+      "channels": 2,
+      "frames": 5280,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 73,
+      "name": "marimba_bonk_soft",
+      "path": "Audio Files/marimba_bonk_soft.wav",
+      "channels": 2,
+      "frames": 8137,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 75,
+      "name": "wood_knock_soft",
+      "path": "Audio Files/wood_knock_soft.wav",
+      "channels": 2,
+      "frames": 3726,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 77,
+      "name": "kal_C5",
+      "path": "Audio Files/kal_C5.wav",
+      "channels": 2,
+      "frames": 21600,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 79,
+      "name": "kal_G5",
+      "path": "Audio Files/kal_G5.wav",
+      "channels": 2,
+      "frames": 23040,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 82,
+      "name": "kal_C6",
+      "path": "Audio Files/kal_C6.wav",
+      "channels": 2,
+      "frames": 27840,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 85,
+      "name": "kal_E4",
+      "path": "Audio Files/kal_E4.wav",
+      "channels": 2,
+      "frames": 20160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 87,
+      "name": "kal_D5",
+      "path": "Audio Files/kal_D5.wav",
+      "channels": 2,
+      "frames": 20160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 89,
+      "name": "kal_A4",
+      "path": "Audio Files/kal_A4.wav",
+      "channels": 2,
+      "frames": 20160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 92,
+      "name": "kal_B5",
+      "path": "Audio Files/kal_B5.wav",
+      "channels": 2,
+      "frames": 23040,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 94,
+      "name": "kal_E6",
+      "path": "Audio Files/kal_E6.wav",
+      "channels": 2,
+      "frames": 27840,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 97,
+      "name": "glock_C7",
+      "path": "Audio Files/glock_C7.wav",
+      "channels": 2,
+      "frames": 31200,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 99,
+      "name": "glock_G6",
+      "path": "Audio Files/glock_G6.wav",
+      "channels": 2,
+      "frames": 20160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 101,
+      "name": "glock_A6",
+      "path": "Audio Files/glock_A6.wav",
+      "channels": 2,
+      "frames": 20160,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 103,
+      "name": "glock_E7",
+      "path": "Audio Files/glock_E7.wav",
+      "channels": 2,
+      "frames": 26400,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 105,
+      "name": "glock_G7",
+      "path": "Audio Files/glock_G7.wav",
+      "channels": 2,
+      "frames": 34560,
+      "sample_rate": 48000,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    }
+  ],
+  "videos": [],
+  "busses": [
+    {
+      "id": 6,
+      "name": "CozyRoom_Verb",
+      "format": "Stereo"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "Out 1-2",
+      "first_channel": 0,
+      "format": "Stereo"
+    }
+  ],
+  "markers": [
+    {
+      "id": 9,
+      "number": 1,
+      "name": "01_UI_Start",
+      "kind": "Marker",
+      "start": 0,
+      "end": 0,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 10,
+      "number": 2,
+      "name": "02_Card_Appear_01",
+      "kind": "Marker",
+      "start": 96000,
+      "end": 96000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 11,
+      "number": 3,
+      "name": "03_Card_Appear_02",
+      "kind": "Marker",
+      "start": 144000,
+      "end": 144000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 12,
+      "number": 4,
+      "name": "04_Card_Appear_03",
+      "kind": "Marker",
+      "start": 192000,
+      "end": 192000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 13,
+      "number": 5,
+      "name": "05_Card_Appear_04",
+      "kind": "Marker",
+      "start": 240000,
+      "end": 240000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 14,
+      "number": 6,
+      "name": "06_Card_Flip_Open_01",
+      "kind": "Marker",
+      "start": 288000,
+      "end": 288000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 15,
+      "number": 7,
+      "name": "07_Card_Flip_Open_02",
+      "kind": "Marker",
+      "start": 336000,
+      "end": 336000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 16,
+      "number": 8,
+      "name": "08_Card_Flip_Open_03",
+      "kind": "Marker",
+      "start": 384000,
+      "end": 384000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 17,
+      "number": 9,
+      "name": "09_Card_Flip_Open_04",
+      "kind": "Marker",
+      "start": 432000,
+      "end": 432000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 18,
+      "number": 10,
+      "name": "10_Card_Flip_Close_01",
+      "kind": "Marker",
+      "start": 480000,
+      "end": 480000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 19,
+      "number": 11,
+      "name": "11_Card_Flip_Close_02",
+      "kind": "Marker",
+      "start": 528000,
+      "end": 528000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 20,
+      "number": 12,
+      "name": "12_Card_Flip_Close_03",
+      "kind": "Marker",
+      "start": 576000,
+      "end": 576000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 21,
+      "number": 13,
+      "name": "13_Match_Found_01",
+      "kind": "Marker",
+      "start": 624000,
+      "end": 624000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 22,
+      "number": 14,
+      "name": "14_Match_Found_02",
+      "kind": "Marker",
+      "start": 696000,
+      "end": 696000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 23,
+      "number": 15,
+      "name": "15_Match_Found_03",
+      "kind": "Marker",
+      "start": 768000,
+      "end": 768000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 24,
+      "number": 16,
+      "name": "16_Mismatch_Soft_01",
+      "kind": "Marker",
+      "start": 840000,
+      "end": 840000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 25,
+      "number": 17,
+      "name": "17_Mismatch_Soft_02",
+      "kind": "Marker",
+      "start": 912000,
+      "end": 912000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 26,
+      "number": 18,
+      "name": "18_Win_Disappear_Pop_01",
+      "kind": "Marker",
+      "start": 984000,
+      "end": 984000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 27,
+      "number": 19,
+      "name": "19_Win_Disappear_Pop_02",
+      "kind": "Marker",
+      "start": 1032000,
+      "end": 1032000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 28,
+      "number": 20,
+      "name": "20_Win_Disappear_Pop_03",
+      "kind": "Marker",
+      "start": 1080000,
+      "end": 1080000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 29,
+      "number": 21,
+      "name": "21_Win_Fanfare",
+      "kind": "Marker",
+      "start": 1128000,
+      "end": 1128000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 30,
+      "number": 22,
+      "name": "DEMO_Mini_Gameplay_Round",
+      "kind": "Marker",
+      "start": 1272000,
+      "end": 1272000,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    }
+  ],
+  "groups": [],
+  "auto_names": {},
+  "edit": {
+    "tool": "Smart",
+    "edit_mode": "Slip",
+    "selection": {
+      "start": 0,
+      "end": 0
+    },
+    "selected_tracks": [
+      8
+    ],
+    "selected_clips": [],
+    "selected_sources": [],
+    "playhead": 0,
+    "grid": {
+      "Note": {
+        "value": "Sixteenth",
+        "dotted": false,
+        "triplet": false
+      }
+    },
+    "nudge": {
+      "Seconds": 1.0
+    },
+    "grid_follow_main": false,
+    "nudge_follow_main": false,
+    "grid_clips_markers": false,
+    "grid_lines": true,
+    "main_counter": "MinSecs",
+    "sub_counter": "Samples",
+    "zoom": {
+      "samples_per_px": 1024.0,
+      "scroll": 0,
+      "waveform_zoom": 1.0,
+      "presets": [
+        64.0,
+        256.0,
+        1024.0,
+        4096.0,
+        16384.0
+      ]
+    },
+    "zoom_toggle": null,
+    "rulers": [
+      "bars_beats",
+      "min_secs",
+      "tempo",
+      "meter",
+      "markers"
+    ],
+    "link_timeline_edit": true,
+    "link_track_edit": false,
+    "insertion_follows_playback": false,
+    "loop_playback": false,
+    "pre_post_roll": false,
+    "pre_roll": 96000,
+    "post_roll": 96000,
+    "tab_to_transient": false,
+    "automation_follows_edit": true,
+    "markers_follow_edit": false,
+    "layered_editing": false,
+    "mirrored_midi": false,
+    "click": false,
+    "countoff": false,
+    "countoff_bars": 2,
+    "midi_merge": false,
+    "record_mode": "normal",
+    "loop_record": false,
+    "quickpunch": false,
+    "scrolling": "page",
+    "solo_mode": "sip",
+    "pre_fader_metering": false,
+    "delay_compensation": true,
+    "keyboard_focus": "commands",
+    "timeline_selection": {
+      "start": 0,
+      "end": 0
+    },
+    "flags": [
+      "io.none_is_no_input",
+      "view.clip.gain_line",
+      "view.clip.name",
+      "view.clip.overlap_shadows",
+      "view.marker.ruler_lines",
+      "waveform.peak"
+    ],
+    "values": {}
+  },
+  "next_id": 197,
+  "comments": "",
+  "midi_originals": {}
+}

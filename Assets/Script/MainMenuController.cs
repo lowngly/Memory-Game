@@ -75,6 +75,7 @@ public class MainMenuController : MonoBehaviour
     private IEnumerator FadeOutAndStartRoutine()
     {
         isStarting = true;
+        AudioManager.Instance?.PlayStartGame();
 
         float startLogoAlpha = logoCanvasGroup != null ? logoCanvasGroup.alpha : 1f;
         float startPromptAlpha = promptCanvasGroup != null ? promptCanvasGroup.alpha : 1f;

@@ -1,0 +1,22 @@
+id,category,asset_path,trigger_script,trigger_event,target_dur_s,target_peak_dbfs,layers_role
+1,UI_Start,Assets/Audio/SFX/UI_Start/ui_start_play.wav,MainMenuController.cs,Start press anywhere,0.55,-4.0,wood_tap+kalimba_up+glass_sparkle
+2,Card_Appear,Assets/Audio/SFX/Card_Appear/card_appear_01.wav,Card.cs,PlayAppearAnimation var1,0.11,-6.5,mouth_pop+tiny_wood_tap
+3,Card_Appear,Assets/Audio/SFX/Card_Appear/card_appear_02.wav,Card.cs,PlayAppearAnimation var2,0.11,-6.5,mouth_pop+tiny_wood_tap
+4,Card_Appear,Assets/Audio/SFX/Card_Appear/card_appear_03.wav,Card.cs,PlayAppearAnimation var3,0.11,-6.5,mouth_pop+tiny_wood_tap
+5,Card_Appear,Assets/Audio/SFX/Card_Appear/card_appear_04.wav,Card.cs,PlayAppearAnimation var4,0.11,-6.5,mouth_pop+tiny_wood_tap
+6,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_open_01.wav,Card.cs,Show flip open var1,0.20,-5.5,card_flick+soft_pop
+7,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_open_02.wav,Card.cs,Show flip open var2,0.20,-5.5,card_flick+soft_pop
+8,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_open_03.wav,Card.cs,Show flip open var3,0.20,-5.5,card_flick+soft_pop
+9,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_open_04.wav,Card.cs,Show flip open var4,0.20,-5.5,card_flick+soft_pop
+10,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_close_01.wav,Card.cs,Hide flip close var1,0.18,-7.0,soft_card_turn+muted_pop
+11,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_close_02.wav,Card.cs,Hide flip close var2,0.18,-7.0,soft_card_turn+muted_pop
+12,Card_Flip,Assets/Audio/SFX/Card_Flip/card_flip_close_03.wav,Card.cs,Hide flip close var3,0.18,-7.0,soft_card_turn+muted_pop
+13,Match,Assets/Audio/SFX/Match/match_found_01.wav,CardController.cs,Match found var1,0.52,-3.5,pop+kalimba_double+glass_chime
+14,Match,Assets/Audio/SFX/Match/match_found_02.wav,CardController.cs,Match found var2,0.52,-3.5,pop+kalimba_double+glass_chime
+15,Match,Assets/Audio/SFX/Match/match_found_03.wav,CardController.cs,Match found var3,0.52,-3.5,pop+kalimba_double+glass_chime
+16,Mismatch,Assets/Audio/SFX/Mismatch/mismatch_soft_01.wav,CardController.cs,Mismatch before flipback var1,0.36,-5.5,soft_wood_bonk+kalimba_down
+17,Mismatch,Assets/Audio/SFX/Mismatch/mismatch_soft_02.wav,CardController.cs,Mismatch before flipback var2,0.36,-5.5,soft_wood_bonk+kalimba_down
+18,Win,Assets/Audio/SFX/Win/win_disappear_pop_01.wav,Card.cs,PlayDisappearAnimation var1,0.13,-6.0,bubble_pop+tiny_chime
+19,Win,Assets/Audio/SFX/Win/win_disappear_pop_02.wav,Card.cs,PlayDisappearAnimation var2,0.13,-6.0,bubble_pop+tiny_chime
+20,Win,Assets/Audio/SFX/Win/win_disappear_pop_03.wav,Card.cs,PlayDisappearAnimation var3,0.13,-6.0,bubble_pop+tiny_chime
+21,Win,Assets/Audio/SFX/Win/win_fanfare.wav,CardController.cs,WinDisappearRoutine all matched,1.45,-3.0,wood_tap+kalimba_arp+bell_cascade+final_pop

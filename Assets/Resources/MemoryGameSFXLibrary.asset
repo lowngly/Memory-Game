@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c015b0b7c62abf479c7f43634a9c94f, type: 3}
+  m_Name: MemoryGameSFXLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::MemoryGameSFXLibrary
+  startPlay: {fileID: 8300000, guid: 4848b9672ef37b74ea4e8efd75fc25e8, type: 3}
+  cardAppear:
+  - {fileID: 8300000, guid: fd7f1eccf837d2c48aaaabf5bbc4d819, type: 3}
+  - {fileID: 8300000, guid: 2871f75d5241c6e48bfa8d080f43e65e, type: 3}
+  - {fileID: 8300000, guid: afab32ad06ff3c344b2d54a5a07b35a7, type: 3}
+  - {fileID: 8300000, guid: 1bdd632c9b1468f40938e402e84694bb, type: 3}
+  cardFlipOpen:
+  - {fileID: 8300000, guid: 621ce6ed716ce384798fc47fef4872e9, type: 3}
+  - {fileID: 8300000, guid: b8fe5cf14782154449288907b9cc7927, type: 3}
+  - {fileID: 8300000, guid: de8b12504a234504fa8e0bc089906a0c, type: 3}
+  - {fileID: 8300000, guid: ef2ec94f871320f47896bc50dc45da5d, type: 3}
+  cardFlipClose:
+  - {fileID: 8300000, guid: 52ccc8886b18245408332ead29fce9df, type: 3}
+  - {fileID: 8300000, guid: 2749549856a60424c94f1e70e32f78ab, type: 3}
+  - {fileID: 8300000, guid: 0cf12fcb612534f4c88aef6ec1068278, type: 3}
+  matchFound:
+  - {fileID: 8300000, guid: f6c0acf708f64b748bccc304dfe40aea, type: 3}
+  - {fileID: 8300000, guid: 3f9c3ceb29f0bf1499ea69aefe95a3a6, type: 3}
+  - {fileID: 8300000, guid: 99821f95716677541a28f29adca51eb7, type: 3}
+  mismatchSoft:
+  - {fileID: 8300000, guid: 0f68cd70f60622d409a9065a2ee01173, type: 3}
+  - {fileID: 8300000, guid: cc447e3e39df3cc418af633a81d10bee, type: 3}
+  winDisappearPop:
+  - {fileID: 8300000, guid: b83470cbef4c0c54d98539972f75bc97, type: 3}
+  - {fileID: 8300000, guid: 8b8c91f5124b55544922ada82fd1ada4, type: 3}
+  - {fileID: 8300000, guid: f6782f73aa6082844a0e6d53524e154f, type: 3}
+  winFanfare: {fileID: 8300000, guid: fe5546c1de7b1df4198ac98b2e5bb003, type: 3}
+  masterSfxVolume: 0.9
+  cardAppearVolume: 0.65
+  cardFlipOpenVolume: 0.78
+  cardFlipCloseVolume: 0.6
+  matchVolume: 0.9
+  mismatchVolume: 0.72
+  winPopVolume: 0.68
+  winFanfareVolume: 0.95

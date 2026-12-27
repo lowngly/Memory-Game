@@ -1,0 +1,19 @@
+{
+  "source": "freesound",
+  "freesound_id": 757257,
+  "title": "Wine cork",
+  "source_url": "https://freesound.org/people/HenKonen/sounds/757257/",
+  "creator": "HenKonen",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "original_type": "wav",
+  "samplerate": 48000.0,
+  "bitdepth": 16,
+  "is_original_file": true,
+  "is_verified_real_foley": true,
+  "tags": [
+    "cork",
+    "pop",
+    "sfx"
+  ],
+  "description": "The sound of a wine cork popping off the bottle."
+}

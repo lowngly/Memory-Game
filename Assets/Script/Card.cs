@@ -80,6 +80,8 @@ public class Card : MonoBehaviour
         if (delay > 0f)
             yield return new WaitForSeconds(delay);
 
+        AudioManager.Instance?.PlayCardAppear();
+
         // Tahap 1: Membesar dari 0 ke 1.12 (efek membal dikit) sambil muncul terang
         float growTime = appearDuration * 0.7f;
         float elapsed = 0f;
@@ -119,6 +121,8 @@ public class Card : MonoBehaviour
     {
         if (delay > 0f)
             yield return new WaitForSeconds(delay);
+
+        AudioManager.Instance?.PlayWinDisappearPop();
 
         float startAlpha = canvasGroup.alpha;
 
@@ -186,6 +190,10 @@ public class Card : MonoBehaviour
     private IEnumerator FlipRoutine(bool showFront)
     {
         isFlipping = true;
+        if (showFront)
+            AudioManager.Instance?.PlayCardFlipOpen();
+        else
+            AudioManager.Instance?.PlayCardFlipClose();
         float halfDuration = flipDuration * 0.5f;
         float elapsed = 0f;
 
