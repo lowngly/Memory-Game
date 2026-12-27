@@ -1,0 +1,20 @@
+{
+  "source": "freesound",
+  "freesound_id": 84322,
+  "title": "flipCard.wav",
+  "source_url": "https://freesound.org/people/Splashdust/sounds/84322/",
+  "creator": "Splashdust",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "original_type": "wav",
+  "samplerate": 44100.0,
+  "bitdepth": 16,
+  "is_original_file": true,
+  "is_verified_real_foley": true,
+  "tags": [
+    "card",
+    "card-game",
+    "flip",
+    "flip-card"
+  ],
+  "description": "The sound of flipping a card on a table."
+}

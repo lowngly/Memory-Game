@@ -1,0 +1,29 @@
+{
+  "source": "freesound",
+  "freesound_id": 691772,
+  "title": "A3 hard - kalimba",
+  "source_url": "https://freesound.org/people/hollandm/sounds/691772/",
+  "creator": "hollandm",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "original_type": "wav",
+  "samplerate": 44100.0,
+  "bitdepth": 16,
+  "is_original_file": true,
+  "is_verified_real_foley": true,
+  "tags": [
+    "a3",
+    "african",
+    "instrument",
+    "kalimba",
+    "mbira",
+    "metal",
+    "plink",
+    "thumb-piano",
+    "tines",
+    "ting",
+    "tink",
+    "tone",
+    "tuned"
+  ],
+  "description": "The note of A3 played on a Kalimba\n\nRecorded using both a microphone (AKG P220) and the kalimba's inbuilt pickup in Ableton Live Suite 11\n\nVelocity: loud"
+}

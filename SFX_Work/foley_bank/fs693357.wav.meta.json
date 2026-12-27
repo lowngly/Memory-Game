@@ -1,0 +1,31 @@
+{
+  "source": "freesound",
+  "freesound_id": 693357,
+  "title": "Glock-G4.wav",
+  "source_url": "https://freesound.org/people/hollandm/sounds/693357/",
+  "creator": "hollandm",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "original_type": "wav",
+  "samplerate": 44100.0,
+  "bitdepth": 16,
+  "is_original_file": true,
+  "is_verified_real_foley": true,
+  "tags": [
+    "G4",
+    "bell",
+    "chimes",
+    "chromatic",
+    "glock",
+    "glockenspeil",
+    "glockenspiel",
+    "high-pitched",
+    "metal",
+    "music",
+    "musical-instrument",
+    "tinkly",
+    "toy",
+    "toy-instruments",
+    "tuned-percussion"
+  ],
+  "description": "The note of G4, played with a plastic beater on a vintage 20-note toy glockenspiel. Recorded with an AKG P220 large diaphragm condenser microphone using Ableton Live Suite 11. No audio processing."
+}

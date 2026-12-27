@@ -1,0 +1,22 @@
+{
+  "source": "freesound",
+  "freesound_id": 11072,
+  "title": "a#2.wav",
+  "source_url": "https://freesound.org/people/angstrom/sounds/11072/",
+  "creator": "angstrom",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "original_type": "wav",
+  "samplerate": 44100.0,
+  "bitdepth": 16,
+  "is_original_file": true,
+  "is_verified_real_foley": true,
+  "tags": [
+    "glockenspiel",
+    "instrument",
+    "note",
+    "pitched",
+    "short",
+    "unprocessed"
+  ],
+  "description": "a#2 glockenspiel note in mono, recorded using an AKG c3000b and straight into my 'puter.\r\nPart of a set. The glockenspiel is a 3 octave educational type, not a\r\nbig orchestral one, so the octave numbers supplied are actually about 4\r\noctaves lower than true!"
+}

@@ -107,6 +107,7 @@ public class CardController : MonoBehaviour
 
         if (firstSelected.IconSprite == secondSelected.IconSprite)
         {
+            AudioManager.Instance?.PlayMatchFound();
             firstSelected.SetMatched();
             secondSelected.SetMatched();
             matchedPairs++;
@@ -122,6 +123,8 @@ public class CardController : MonoBehaviour
         }
         else
         {
+            AudioManager.Instance?.PlayMismatch();
+
             // Kalo salah, tunggu bentar biar pemain bisa ngafalin posisinya sebelum muter nutup lagi
             yield return new WaitForSeconds(flipBackDelay);
 
@@ -140,6 +143,8 @@ public class CardController : MonoBehaviour
     {
         // Kasih jeda dikit biar efek memudar kartu terakhir kelihatan dulu
         yield return new WaitForSeconds(0.35f);
+
+        AudioManager.Instance?.PlayWinFanfare();
 
         for (int i = 0; i < spawnedCards.Count; i++)
         {
